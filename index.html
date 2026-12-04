@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="utf-8"><title>Battery ageing</title></head>
+<body>
+  <h1>Battery capacity fade</h1>
+  <div id="filters"></div>
+  <div style="position: relative; height: 70vh;">
+    <canvas id="capacity"></canvas>
+  </div>  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <h2 id="curve-title">Click a point above to see its voltage curve</h2>
+  <label><input type="checkbox" id="small" checked> Downsample</label>
+  <div style="position: relative; height: 50vh;">
+    <canvas id="curve"></canvas>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
