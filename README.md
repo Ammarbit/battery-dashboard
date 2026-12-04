@@ -3,8 +3,10 @@
 Capacity fade and discharge curves for NASA cells B0005, B0006, B0007, B0018.
 
 ## Run
-py export.py   (needs the .mat files in data/)
-py -m http.server 8000
+Needs the .mat files in data/.
+
+    py export.py
+    py -m http.server 8000
 
 ## What I found
 - First cycle below 1.4 Ah: B0018 97, B0006 109, B0005 125, B0007 not reached
