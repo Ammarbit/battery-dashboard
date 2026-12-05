@@ -1,5 +1,7 @@
 # Battery ageing dashboard
 
+Live demo: https://ammarbit.github.io/battery-dashboard/
+
 Capacity fade and discharge curves for NASA cells B0005, B0006, B0007, B0018.
 <img width="2544" height="1304" alt="image" src="https://github.com/user-attachments/assets/d4f69e2c-09d4-4e2d-8a2f-7e5052d8fc64" />
 
